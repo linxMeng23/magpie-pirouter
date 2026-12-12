@@ -1,0 +1,22 @@
+{
+  "name": "magpie-pirouter-astra-free",
+  "version": "0.1.0",
+  "description": "Unofficial free-window-only PiRouter GPT-6.2 Astra provider for Magpie",
+  "type": "module",
+  "main": "./index.mjs",
+  "files": [
+    "index.mjs",
+    "README.md"
+  ],
+  "keywords": [
+    "magpie",
+    "opencode-plugin",
+    "pirouter"
+  ],
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "test": "node --test"
+  }
+}
